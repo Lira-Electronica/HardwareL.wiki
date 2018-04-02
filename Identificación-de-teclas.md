@@ -7,4 +7,4 @@ Para esta etapa se utilizará un sensor infrarrojo para identificar a qué dista
 ## **Identificación de columnas**
 ***
 
-En esta etapa se utilizará 
+En esta etapa se utilizará un sensor láser, el cual estará conformado por un par de _Fotodiodo_ y _Fototransistor_
