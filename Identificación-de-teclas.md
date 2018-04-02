@@ -22,6 +22,8 @@ Las 12 notas de una octava, están separadas por lo que en música se denomina u
 
 En este caso, el sensor láser se encarga de reconocer cual de las dos columnas se está tocando, la columna de sonidos naturales o la columna de los sostenidos.
 
+El circuito de acondicionamiento utilizado en este caso es:
+
 
 
 ## **Canal de Adquisición**
