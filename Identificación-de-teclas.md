@@ -28,7 +28,7 @@ El circuito de acondicionamiento utilizado está compuesto por:
    1. Vcc de 5V y resistencia de 1kΩ.
    2. Un comparador, para convertir la señal analógica a una señal digital. En este caso se utiliza para la referencia un divisor de tensión para generar 4.36V y se compara con la salida del sensor laser.
 
-
+[Sensor led](https://drive.google.com/file/d/19CbR2b930NFharWaw1SSZX3u-jbwTCiN/view?usp=sharing)
 ## **Canal de Adquisición**
 ***
 
