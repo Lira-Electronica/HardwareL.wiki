@@ -2,7 +2,9 @@
 ## **Sensor de proximidad**
 ***
 
-Para esta etapa se utiliza un sensor infrarrojo para identificar a qué distancia se encuentra la baqueta al momento de tocar la tecla.
+En primer lugar, se utiliza un sensor infrarrojo para identificar la distancia a la que se encuentra la baqueta al  tocar la tecla.
+
+Este sensor se trabaja por reflexión, cuando la baqueta interrumpa la luz transmitida por el sensor, se detecta que está en el área delimitada por el sensor y en ese instante comienza el tiempo de medición. Y así, obtener la distancia antes mencionada.
 
 El modelo a usar es el _GP2Y0A21YK_ y sus características son:
 
@@ -11,7 +13,11 @@ El modelo a usar es el _GP2Y0A21YK_ y sus características son:
 * Supply voltage (Vcc): 4.5V a 5.5V. 
 * Output terminal voltage: -0.3V a (Vcc + 0.3)V.
 
-La Lira tendrá una distancia de 45cm, a partir de ahí, el rango utilizado es desde 10cm hasta 45cm. Y para este rango se representará una octava correspondiente a la escala musical, para la representación de la lira se utilizará la _octava 5_.  El intervalo musical de octava no siempre tiene una relación de frecuencias de 2:1 como la octava "teórica".
+El sensor sharp 
+
+![Diagrama de Bloque del Sensor Sharp](https://drive.google.com/file/d/1_QRhYc1BB4LB_DsTeEuSKcDsOUbRIzeY/view?usp=sharing)
+
+La Lira tendrá un tamaño de 30cm, a partir de ahí, el rango utilizado es desde 10cm hasta 45cm. Y para este rango se representará una octava correspondiente a la escala musical, para la representación de la lira se utilizará la _octava 5_.  El intervalo musical de octava no siempre tiene una relación de frecuencias de 2:1 como la octava "teórica".
 
 
 ## **Identificación de columnas**
