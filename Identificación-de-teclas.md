@@ -13,11 +13,11 @@ El modelo a usar es el _GP2Y0A21YK_ y sus características son:
 * Supply voltage (Vcc): 4.5V a 5.5V. 
 * Output terminal voltage: -0.3V a (Vcc + 0.3)V.
 
-El sensor sharp 
+Diagrama de Bloques (Imagen)
+Imagen del sensor (Imagen)
 
-![Diagrama de Bloque del Sensor Sharp](https://drive.google.com/file/d/1_QRhYc1BB4LB_DsTeEuSKcDsOUbRIzeY/view?usp=sharing)
 
-La Lira tendrá un tamaño de 30cm, a partir de ahí, el rango utilizado es desde 10cm hasta 45cm. Y para este rango se representará una octava correspondiente a la escala musical, para la representación de la lira se utilizará la _octava 5_.  El intervalo musical de octava no siempre tiene una relación de frecuencias de 2:1 como la octava "teórica".
+La Lira tendrá un tamaño de 30cm y el rango utilizado es desde 10cm hasta 30cm. Y se representará la quinta octava musical para la emisión de los sonidos de la lira.
 
 
 ## **Identificación de columnas**
