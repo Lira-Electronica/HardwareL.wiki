@@ -65,20 +65,48 @@ _Gráfico 4: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonid
 
 La ecuación exponencial en este caso es _distancia=0.6041∙e^(0.0078∙ADC)_, con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
 
-
+***
 ## **Identificación de columnas**
 ***
-En esta etapa se utiliza un sensor láser, el cual estará conformado por un par de _Fotodiodo_ y _Fototransistor_.
+En esta etapa se utiliza un sensor láser, conformado por un par de Fotodiodo y Fototransistor.
 
 Las 12 notas de una octava, están separadas por lo que en música se denomina un semitono, y que es la mínima distancia tonal que puede haber entre dos notas cualesquiera. Una melodía es una sucesión de "notas", que hacen vibrar el aire a frecuencias distintas.
 
-En este caso, el sensor láser se encarga de reconocer cual de las dos columnas se está tocando, la columna de sonidos naturales o la columna de los sostenidos.
+En este caso, el sensor láser se encarga de reconocer cuál de las dos columnas se está tocando, la columna de sonidos naturales o la columna de los sostenidos.
+
+El emisor utilizado es el Fotodiodo NTE30047:
+
+* Forward Voltage(Vf):
+1. Máximo: 1.45V.
+2. Típico: 1.25V.
+* Forward current (If):
+1. Pico: 2A. 
+2. Continuo: 150mA.
+
+
+_Figura 5: Fotodiodo NTE30047._
+
+El receptor que se utilizó es el Fototransistor XRNI53W:
+
+* Voltaje de ruptura colector-emisor: 30V.
+* Voltaje de ruptura emisor- colector: 5V
+* Vce(saturación): 0.8V
+* Iceo: 100nA.
+
+
+_Figura 6: Fototransistor XRNI53W._
 
 El circuito de acondicionamiento utilizado está compuesto por:
+
 * Para el fotodiodo: Vcc de 5V y una resistencia de 100Ω.
-* Para el fototransistor: 
-   1. Vcc de 5V y resistencia de 1kΩ.
-   2. Un comparador, para convertir la señal analógica a una señal digital. En este caso se utiliza para la referencia un divisor de tensión para generar 4.36V y se compara con la salida del sensor laser.
+* Para el fototransistor: Vcc de 5V y resistencia de 1kΩ.
+
+_Figura 7: Configuración para un sensor laser conformado por un par de Fotodiodo y Fototransistor._
+
+Con la configuración de la Figura 7, se obtiene la interrupción necesaria para indicar cual sonido se quiere entonar si los sostenidos o los naturales, pero para procesar esta señal y así convertirla de analógica a digital, se utiliza un comparador LM311. Para tener una tensión de referencia de 4.36V, se realiza un divisor con 1kΩ y 6.8kΩ, así se compara con la salida del receptor. Entonces, mientras conduzca se tendrán 5V a la salida del comparador y cuando se interrumpa serán 0V. Por lo que se utiliza la configuración de la Figura 8.
+
+
+_Figura 8: Circuito de la configuración del sensor láser con el circuito de acondicionamiento correspondiente para generar una señal de 0V o 5V si esta es interrumpida o no._
 
 [Sensor led](https://drive.google.com/file/d/19CbR2b930NFharWaw1SSZX3u-jbwTCiN/view?usp=sharing)
 ## **Canal de Adquisición**
