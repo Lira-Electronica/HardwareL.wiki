@@ -101,7 +101,7 @@ _**Datasheet 3: Fotodiodo NTE30047**_
 ###
 ![Fotodiodo](https://github.com/Lira-Electronica/HardwareL/blob/master/Fotodiodo.JPG)
 
-_**Figura 5: Fotodiodo NTE30047.**_
+_**Figura 6: Fotodiodo NTE30047.**_
 ##
 El receptor que se utilizó es el **Fototransistor XRNI53W**:
 
@@ -111,7 +111,7 @@ _**Datasheet 4: Fototransistor XRNI53W**_
 ###
 ![Fototransistor](https://github.com/Lira-Electronica/HardwareL/blob/master/Fototransistor.JPG)
 
-_**Figura 6: Fototransistor XRNI53W.**_
+_**Figura 7: Fototransistor XRNI53W.**_
 ##
 El circuito de acondicionamiento utilizado está compuesto por:
 
@@ -120,12 +120,12 @@ El circuito de acondicionamiento utilizado está compuesto por:
 
 ![Configuracion sensor laser](https://github.com/Lira-Electronica/HardwareL/blob/master/Sensor%20l%C3%A1ser%20configuraci%C3%B3n.png)
 
-_**Figura 7: Configuración para un sensor laser conformado por un par de Fotodiodo y Fototransistor.**_
+_**Figura 8: Configuración para un sensor laser conformado por un par de Fotodiodo y Fototransistor.**_
 ###
 Con la configuración de la Figura 7, se obtiene la interrupción necesaria para indicar cual sonido se quiere entonar si los sostenidos o los naturales, pero para procesar esta señal y así convertirla de analógica a digital, se utiliza un comparador LM311. Para tener una tensión de referencia de 4.36V, se realiza un divisor con 1kΩ y 6.8kΩ, así se compara con la salida del receptor. Entonces, mientras conduzca se tendrán 5V a la salida del comparador y cuando se interrumpa serán 0V. Por lo que se utiliza la configuración de la Figura 8.
 
 ![Configuracion sensor laser y circuito de acondicionamiento](https://github.com/Lira-Electronica/HardwareL/blob/master/Sensor%20l%C3%A1ser%20configuraci%C3%B3n%20y%20circuito%20de%20acondicionamiento.png)
 
-_**Figura 8: Circuito de la configuración del sensor láser con el circuito de acondicionamiento correspondiente para generar una señal de 0V o 5V si esta es interrumpida o no.**_
+_**Figura 9: Circuito de la configuración del sensor láser con el circuito de acondicionamiento correspondiente para generar una señal de 0V o 5V si esta es interrumpida o no.**_
 ##
 
