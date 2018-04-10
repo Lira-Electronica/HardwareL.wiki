@@ -62,7 +62,7 @@ _Tabla 3: Valores para el sensor de sonidos naturales._
 
 _Gráfico 3: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Naturales._
 
-La ecuación exponencial obtenida es _distancia=0.6154∙e^(0.0078∙ADC)_, con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
+La ecuación exponencial obtenida es![ecuacion naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/ecuacion%20para%20la%20caracterizacion%20sensor%20sharp%20naturales.JPG), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
 
 Luego, para la columna izquierda de los sonidos sostenidos, se hicieron las mismas mediciones hechas para la columna derecha:
 
@@ -74,7 +74,7 @@ _Tabla 4: Valores para el sensor de sonidos sostenidos._
 
 _Gráfico 4: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Sostenidos._
 
-La ecuación exponencial en este caso es _distancia=0.6041∙e^(0.0078∙ADC)_, con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
+La ecuación exponencial en este caso es ![ecuacion sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/ecuacion%20para%20la%20caracterizacion%20sensor%20sharp%20sostenidos.JPG), con esta ecuación se obtiene con mayor precisión las distancias para cada nota.
 
 ***
 ## **Identificación de columnas**
