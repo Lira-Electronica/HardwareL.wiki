@@ -26,6 +26,15 @@ _**Gráfico 1: Medidas de ADC vs. Ángulos correspondientes al acelerómetro de 
 
 ## **Distorsión**
 ***
-Para obtener distorsión se utilizará un sensor Efecto Hall, este se encarga de medir la fuerza de los campos magnéticos, reemplaza al potenciómetro mecánico. El principio del amplificador controlado por voltaje, se basa en el hecho de que la ganancia puede variar la tensión de control procedente del sensor Hall. Además, no tiene el ruido típico que sí tiene el potenciómetro.
+En esta etapa se emplea distorsión controlada del sonido, en música suele denominarse como overdrive, este sonido es característico del genero Rock, y usualmente se utiliza en guitarras eléctricas, con el fin de dotarles un sonido más característico de la música popular moderna. Esta saturación puede abarcar desde algo muy ligero, hasta un sonido denso y borroso a la vez, cuya tonalidad se hace casi irreconocible en comparación con la señal original. Dicha distorsión se produce por una sobreamplificación o saturación de la corriente de salida de la misma.
+
+Por lo general, al utilizar soft clipping los armónicos pares de la onda sonora tienen una mejor relación armónica y su sonido es más afinado y agradable que en el caso de los armónicos impares.
+
+Se utilizará un sensor Efecto Hall para generar el efecto de distorsión, este sensor se encarga de medir la fuerza de los campos magnéticos. El principio del amplificador controlado por voltaje, se basa en el hecho de que la ganancia puede variar la tensión de control procedente del sensor Hall.  Si fluye corriente por un sensor Hall y se aproxima a un campo magnético que fluye en dirección vertical al sensor, entonces el sensor crea un voltaje saliente proporcional al producto de la fuerza del campo magnético y de la corriente. Por lo que este voltaje se usará para obtener la distorsión del sonido al acercarle un imán.
+
+
+
+_**Figura 2: Sensor Efecto Hall**_
+##
 
 
