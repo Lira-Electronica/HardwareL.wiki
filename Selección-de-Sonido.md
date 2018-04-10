@@ -8,6 +8,17 @@ Para el control del volumen del sonido de la Lira, se utilizó un acelerómetro 
 
 _**Figura 1: Sensor Acelerómetro de 2 ejes**_
 ###
+Las características del acelerómetro de 2 ejes son las siguientes:
+
+![datasheet acelerometro 2 ejes](https://github.com/Lira-Electronica/HardwareL/blob/master/Datasheet%20Acelerometro%202%20ejes.PNG)
+
+_**Datasheet 1: Acelerómetro de 2 ejes.**_
+##
+![diagrama de bloques acelerómetro 2 ejes](https://github.com/Lira-Electronica/HardwareL/blob/master/Diagrama%20de%20Bloques%20del%20acelerometro%20de%202%20ejes.PNG)
+
+_**Figura 2: Diagrama de Bloques del Acelerómetro de 2 ejes.**_
+
+
 Con este sensor se mide el cambio de amplitud de la onda sonora, de tal manera que, al ocurrir dicho cambio, se habilite una amplitud mayor o menor según sea el caso. El acelerómetro mide la aceleración en un determinado eje de coordenadas, en este caso eje X y Y. 
 
 Al cambiar la dirección en la cual apunta sensor, es decir el ángulo en el que este se encuentre respecto a alguno de los ejes, este medirá el cambio de aceleración en los ejes correspondientes y la lira emitirá el sonido correspondiente a esa posición.
