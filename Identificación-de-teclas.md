@@ -90,6 +90,7 @@ Las 12 notas de una octava, están separadas por lo que en música se denomina u
 En este caso, para reconocer cuál de las dos columnas se está tocando, la columna de sonidos naturales o la columna de los sostenidos, se utilizó el sensor fotoeléctrico, con la configuración de sensor de barrera, en la que el emisor y el receptor se colocan opuestos entre sí, alineados, de modo que la luz del fotodiodo incide directamente sobre el fototransistor. La detección se realiza bloqueo, es decir, cuando la baqueta interrumpe el haz de luz.
 
 ![Sensor de barrera](https://github.com/Lira-Electronica/HardwareL/blob/master/Modelo%20de%20barrera%20para%20el%20sensor%20laser.PNG)
+
 _**Figura 5: Sensor de barrera**_
 ##
 El emisor utilizado es el **Fotodiodo NTE30047**:
