@@ -62,5 +62,13 @@ _**Figura 3: Pines del Sensor Efecto Hall**_
 ##
 Por lo general, los sensores Hall funcionan con voltajes de suministro superiores a 3 V, sin embargo, por debajo de los 3.8 V, algunas características pueden estar fuera de las especificaciones. Como se cuenta con dos alimentaciones, 3V y 5V, se opera con la segunda tensión de alimentación.
 
-Para usar este sensor, se debe utilizar una configuración específica con una resistencia de Pull Up, porque si no se utiliza esa resistencia no se tendrá nunca un voltaje a la salida del sensor. Cuando el sensor esté en conducción se tendrá un corto en la salida y no el voltaje deseado y por otro lado, cuando no conduzca se tendrán 0V en la salida. Razones por la cual se utiliza una resistencia para tener a la salida el voltaje de Vcc utilizado.
+Para usar este sensor, se debe utilizar una configuración específica con una resistencia de Pull Up, porque si no se utiliza esa resistencia no se tendrá nunca un voltaje a la salida del sensor. Cuando el sensor esté en conducción se tendrá un corto en la salida y no el voltaje deseado y por otro lado, cuando no conduzca se tendrán 0V en la salida. Razones por la cual se utiliza una resistencia de 10kΩ y así en la salida el tener voltaje de Vcc proporcionado. 
 
+La configuración utilizada frecuentemente es la que se muestra en la _Figura 4_.
+
+![configuracion Pull Up Efecto hall](https://github.com/Lira-Electronica/HardwareL/blob/master/Configuracion%20Efecto%20Hall.JPG)
+
+_**Figura 4: Configuración del sensor Efecto Hall**_
+##
+
+Se caracterizó este sensor con la configuración de la _Figura 4_ y se obtuvo una tensión de 5V a la salida. Luego, se conectó a la etapa de adquisición y el voltaje no sobrepasaba los 3V, entonces se obtuvo una tensión segura para conectar al DEMOQE.
