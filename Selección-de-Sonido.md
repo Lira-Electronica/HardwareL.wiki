@@ -60,8 +60,7 @@ _**Datasheet 2: Sensor de Efecto Hall**_
 
 _**Figura 3: Pines del Sensor Efecto Hall**_
 ##
-Por lo general, los sensores Hall funcionan con voltajes de suministro superiores a 3 V, sin embargo, por debajo de los 3.8 V, algunas características pueden estar fuera de las especificaciones. Es por esto que se utilizó una tensión de 5V de alimentación.
-
+Por lo general, los sensores Hall funcionan con voltajes de suministro superiores a 3 V, sin embargo, por debajo de los 3.8 V, algunas características pueden estar fuera de las especificaciones. Como se cuenta con dos alimentaciones, 3V y 5V, se opera con la segunda tensión de alimentación.
 
 Para usar este sensor, se debe utilizar una configuración específica con una resistencia de Pull Up, porque si no se utiliza esa resistencia no se tendrá nunca un voltaje a la salida del sensor. Cuando el sensor esté en conducción se tendrá un corto en la salida y no el voltaje deseado y por otro lado, cuando no conduzca se tendrán 0V en la salida. Razones por la cual se utiliza una resistencia para tener a la salida el voltaje de Vcc utilizado.
 
