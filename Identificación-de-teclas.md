@@ -14,9 +14,11 @@ El modelo a usar es el GP2Y0A21YK y sus características son:
 * Supply voltage (Vcc): 4.5V a 5.5V.
 * Output terminal voltage: -0.3V a (Vcc + 0.3)V.
 
+![Diagrama Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Diagrama%20de%20Bloques%20de%20Sharp.JPG)
 
 _Figura 2: Diagrama de Bloques del Sensor Infrarrojo Sharp(Imagen)_
 
+![Conexiones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Sharp%20Conexiones.JPG)
 
 _Figura 3: Imagen del Sensor Infrarrojo Sharp (Imagen)_
 
@@ -24,22 +26,27 @@ La Lira tiene un tamaño de 30cm y el rango utilizado para escala es desde 10cm 
 
 Inicialmente, se midió el voltaje máximo que proporciona el sensor, así verificar que no sobrepase los 3V que soporta el DEMOQE. Se utilizó la siguiente configuración:
 
+![Conexiones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/pines%20Sharp.JPG)
 
 _Figura 4: Conexiones del sensor._
 
 Una de las características de este sensor, es que para distancias menores que 10cm los valores de tensión obtenidos tienen altas variaciones y por lo tanto no se suele utilizar este rango de distancias.
 
+![Caracterizaciones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20caracteristicas%20sharp.JPG)
 
 _Tabla 1: Características del sensor Sharp._
 
+![Grafico caracterizaciones Sharp](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Caracteristicas%20Sharp.JPG)
 
 _Gráfico 1: Características de salida del sensor Sharp._
 
 Los valores de tensión obtenidos sobrepasan los 3V, por lo que se debe pasar este sensor por el canal de acondicionamiento y de esta manera tener valores de tensión menores, así proteger el DEMOQE.
 
+![Tabla Sharp luego del canal de acondicionamiento](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Caracteristicas%20Sharp%20luego%20del%20canal%20de%20acondicionamiento.JPG)
 
 _Tabla 2: Características del sensor Sharp en la salida del canal de acondicionamiento._
 
+![Grafico Sharp luego del canal de acondicionamiento](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Caracteristicas%20Sharp%20luego%20del%20canal%20de%20acondicionamiento.JPG)
 
 _Gráfico 2: Características de salida del sensor Sharp._
 
@@ -47,9 +54,11 @@ Luego de verificar que el voltaje no sobrepasara los 3V, se procedió a conectar
 
 En primer lugar, para la columna derecha correspondiente a los sonidos naturales:
 
+![Tabla sonidos naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Sharp%20Sonidos%20Naturales1.JPG)
 
 _Tabla 3: Valores para el sensor de sonidos naturales._
 
+![Grafico sonidos naturales](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Sharp%20Sonidos%20Naturales1.JPG)
 
 _Gráfico 3: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Naturales._
 
@@ -57,9 +66,11 @@ La ecuación exponencial obtenida es _distancia=0.6154∙e^(0.0078∙ADC)_, con 
 
 Luego, para la columna izquierda de los sonidos sostenidos, se hicieron las mismas mediciones hechas para la columna derecha:
 
+![Tabla sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Tabla%20Sharp%20Sonidos%20Sostenidos1.JPG)
 
 _Tabla 4: Valores para el sensor de sonidos sostenidos._
 
+![Grafico sonidos sostenidos](https://github.com/Lira-Electronica/HardwareL/blob/master/Grafico%20Sharp%20Sonidos%20Sostenidos1.JPG)
 
 _Gráfico 4: Medidas de ADC vs Distancias del Sensor correspondiente a los Sonidos Sostenidos._
 
