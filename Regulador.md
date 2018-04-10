@@ -1,4 +1,4 @@
-En esta etapa se busca alimentar el circuito sin necesidad de utilizar las fuentes del laboratorio, de esta manera trabajar en el proyecto desde cualquier lugar. Es por esto que se utiliza el circuito regulador de la _Figura 1_.
+En esta etapa se busca alimentar el circuito sin necesidad de utilizar las fuentes del laboratorio, de esta manera trabajar en el proyecto desde cualquier lugar. Es por esto que se utiliza el circuito regulador de la _**Figura 1**_.
 
 ![Circuito Regulador](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20Regulador.PNG)
 
