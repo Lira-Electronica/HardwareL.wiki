@@ -32,7 +32,7 @@ Por lo general, al utilizar soft clipping los armónicos pares de la onda sonora
 
 Se utilizará un sensor Efecto Hall para generar el efecto de distorsión, este sensor se encarga de medir la fuerza de los campos magnéticos. El principio del amplificador controlado por voltaje, se basa en el hecho de que la ganancia puede variar la tensión de control procedente del sensor Hall.  Si fluye corriente por un sensor Hall y se aproxima a un campo magnético que fluye en dirección vertical al sensor, entonces el sensor crea un voltaje saliente proporcional al producto de la fuerza del campo magnético y de la corriente. Por lo que este voltaje se usará para obtener la distorsión del sonido al acercarle un imán.
 
-
+![sensor efecto hall](https://github.com/Lira-Electronica/HardwareL/blob/master/Sensor%20Efecto%20hall.JPG)
 
 _**Figura 2: Sensor Efecto Hall**_
 ##
