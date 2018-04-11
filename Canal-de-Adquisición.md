@@ -4,8 +4,8 @@ Se utilizaron dos acondicionamientos, uno para los sensores analógicos y otro p
 
 Estos circuitos tienen las siguientes características:
 
-**Circuito de acondicionamiento para los sensores analógicos:**
-
+### **Circuito de acondicionamiento para los sensores analógicos:**
+***
 Se utilizó un el integrado LM324 para el circuito de acondicionamiento, a continuación se presenta el Datasheet:
  
 ![Datasheet LM324](https://github.com/Lira-Electronica/HardwareL/blob/master/Datasheet%20LM324.PNG)
@@ -32,8 +32,8 @@ _**Figura 3: Simulación del circuito de acondicionamiento para los sensores ana
 ##
 
 
-**Circuito de acondicionamiento para los sensores digitales:**
-
+### **Circuito de acondicionamiento para los sensores digitales:**
+***
 En este caso se utilizó el integrado HD74LS04P, que tiene las siguientes características:
 
 ![Datasheet HD74LS04P](https://github.com/Lira-Electronica/HardwareL/blob/master/Datasheet%20HD74LS04P.JPG)
