@@ -128,4 +128,7 @@ Con la configuración de la Figura 7, se obtiene la interrupción necesaria para
 
 _**Figura 9: Circuito de la configuración del sensor láser con el circuito de acondicionamiento correspondiente para generar una señal de 0V o 5V si esta es interrumpida o no.**_
 ##
-
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
