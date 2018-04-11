@@ -18,7 +18,7 @@ _**Figura 1: Pines del amplificador LM324**_
 ##
 Para el acelerómetro de 2 ejes se utilizó la configuración con la resistencia de 200Ω y el diodo zener. En este caso, el voltaje en la salida del circuito de acondicionamiento, se mantuvo cercano a los 2V, por lo que la tensión de salida obtenida cuando se caracterizó el circuito por sí sólo no disminuyó.
 
-Y para el sensor infrarrojo, se utilizó la segunda configuración con el divisor de tensión con las resistencias de 15kΩ y 22Ω, en donde el mayor voltaje obtenido disminuyó de 3.1V a 1.5V aproximadamente.
+En el caso de los dos sensores infrarrojos, se utilizó la segunda configuración con el divisor de tensión con las resistencias de 15kΩ y 22kΩ, en donde el mayor voltaje obtenido disminuyó de 3.1V a 1.5V aproximadamente.
 Las simulaciones de estos circuitos son las obtenidas en la _**Figura 3**_.
 
 ![Circuito acondicionamiento sensores analógicos](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20de%20acondicionamiento%20analogicos.PNG)
@@ -45,7 +45,12 @@ _**Datasheet 2: Inversor HD74LS04P**_
 
 _**Figura 4: Pines del Inversor HD74LS04P**_
 ##
-Para el
+
+Para el sensor Fotoeléctrico de las notas sostenido, se utilizó la configuración con el divisor de tensión de 15kΩ y 22kΩ en serio con la resistencia de 200Ω y el zener. Se obtuvo una tensión aproximada de 3V.
+
+Para el sensor Fotoeléctrico de las notas naturales y el sensor Efecto Hall, se usó la configuración con el divisor de tensión de 15kΩ y 22kΩ en serie con la resistencia de 200Ω y el zener. En este caso, se obtuvo una tensión de 3V aproximadamente.
+
+Estos circuitos se simularon y los resultados obtenidos se encuentran en la _**Figura 6**_.
 
 ![Circuito de acondicionamiento de los sensores digitales](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20de%20acondicionamiento%20digitales.PNG)
 
