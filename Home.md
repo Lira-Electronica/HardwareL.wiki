@@ -8,6 +8,9 @@ _**Circuito del Instrumento realizado**_
 
 _**Diseño Final del Instrumento realizado**_
 
+##
 
+
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
 
 
