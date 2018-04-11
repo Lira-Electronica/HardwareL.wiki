@@ -11,3 +11,7 @@ Se simuló el circuito de la _**Figura 1**_ y se obtuvieron las dos tensiones de
 ![Simulacion regulador](https://github.com/Lira-Electronica/HardwareL/blob/master/Simulacion%20circuito%20Regulador.PNG)
 
 _**Figura 2: Simulación del circuito de alimentación**_
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
