@@ -1,4 +1,4 @@
-En esta etapa se busca alimentar el circuito sin necesidad de utilizar las fuentes del laboratorio, de esta manera trabajar en el proyecto desde cualquier lugar. Es por esto que se utiliza el circuito regulador de la _**Figura 1**_. Para identificar las fuentes se utilizó cableado verde para la alimentación de 5V y naranja para la alimentación de 3V
+En esta etapa se busca alimentar el circuito sin necesidad de utilizar las fuentes del laboratorio, de esta manera trabajar en el proyecto desde cualquier lugar. Es por esto que se utiliza el circuito regulador de la _**Figura 1**_. Para identificar las fuentes se utilizó cableado verde para la alimentación de 5V y naranja para la alimentación de 3V.
 
 ![Circuito Regulador](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20Regulador.PNG)
 
