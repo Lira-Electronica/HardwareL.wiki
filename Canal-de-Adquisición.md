@@ -67,8 +67,8 @@ Por último, en las Figuras 7 y 8 se realizaron los circuitos esquemáticos corr
 
 ![Circuito acondicionamiento canales analógicos con sensores](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20acondicionamiento%20canales%20anal%C3%B3gicos%20con%20sensores.PNG)
 
-_**Figura 7: Circuito de adquisición canales analógicos**_
+_**Figura 7: Circuito de adquisición correspondiente a los canales analógicos**_
 ##
 ![Circuito acondicionamiento canales digitales con sensores](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20acondicionamiento%20canales%20digitales%20con%20sensores.PNG)
 
-_**Figura 8: Circuito de adquisición canales digitales**_
+_**Figura 8: Circuito de adquisición correspondiente a los canales digitales**_
