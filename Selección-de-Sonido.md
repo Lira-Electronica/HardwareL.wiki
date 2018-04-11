@@ -72,3 +72,7 @@ _**Figura 4: Configuración del sensor Efecto Hall**_
 ##
 
 Se caracterizó este sensor con la configuración de la _Figura 4_ y se obtuvo una tensión de 5V a la salida. Luego, se conectó a la etapa de adquisición y el voltaje no sobrepasaba los 3V, entonces se obtuvo una tensión segura para conectar al DEMOQE.
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
