@@ -60,3 +60,15 @@ _**Figura 5: Circuito de acondicionamiento para los sensores digitales**_
 ![Simulacion del circuito de acondicionamiento circuito digitales](https://github.com/Lira-Electronica/HardwareL/blob/master/Simulacion%20Circuito%20Acondicionamiento%20Digitales.PNG)
 
 _**Figura 6: Simulación del circuito de acondicionamiento para los sensores digitales (Amarillo=Salida Fotodiodo y Fototransistor Sonidos Sostenidos, Verde= Salida Sensor Efecto Hall y Rojo= Salida Fotodiodo y Fototransistor Sonidos Naturales)**_
+
+
+***
+Por último, en las Figuras 7 y 8 se realizaron los circuitos esquemáticos correspondientes a las conexiones de los sensores y los canales de acondicionamiento analógicos o digitales, según sea el caso.
+
+![Circuito acondicionamiento canales analógicos con sensores](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20acondicionamiento%20canales%20anal%C3%B3gicos%20con%20sensores.PNG)
+
+_**Figura 7: Circuito de adquisición canales analógicos**_
+##
+![Circuito acondicionamiento canales digitales con sensores](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20acondicionamiento%20canales%20digitales%20con%20sensores.PNG)
+
+_**Figura 8: Circuito de adquisición canales digitales**_
