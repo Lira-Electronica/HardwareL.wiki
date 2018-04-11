@@ -72,3 +72,7 @@ _**Figura 7: Circuito de adquisición correspondiente a los canales analógicos*
 ![Circuito acondicionamiento canales digitales con sensores](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20acondicionamiento%20canales%20digitales%20con%20sensores.PNG)
 
 _**Figura 8: Circuito de adquisición correspondiente a los canales digitales**_
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)
