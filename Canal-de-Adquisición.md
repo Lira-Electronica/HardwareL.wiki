@@ -4,7 +4,7 @@ Se utilizaron dos acondicionamientos, uno para los sensores analógicos y otro p
 
 Estos circuitos tienen las siguientes características:
 
-* Circuito de acondicionamiento para los sensores analógicos:
+*** Circuito de acondicionamiento para los sensores analógicos:**
 
 Se utilizó un el integrado LM324 para el circuito de acondicionamiento, a continuación se presenta el Datasheet:
  
@@ -31,5 +31,27 @@ _**Figura 2: Circuito de acondicionamiento para los sensores analógicos**_
 _**Figura 3: Simulación del circuito de acondicionamiento para los sensores analógicos (Azul=Salida Eje X, Rojo= Eje Y, Verde= Salida Infrarrojo Sonidos Sostenidos y Rosado=Salida Infrarrojo Sonidos Naturales)**_
 ##
 
-* Circuito de acondicionamiento para los sensores digitales:
 
+*** Circuito de acondicionamiento para los sensores digitales:**
+
+En este caso se utilizó el integrado HD74LS04P, que tiene las siguientes características:
+
+![Datasheet HD74LS04P](https://github.com/Lira-Electronica/HardwareL/blob/master/Datasheet%20HD74LS04P.JPG)
+
+_**Datasheet 2: Inversor HD74LS04P**_
+ ##
+
+![pines HD74LS04P](https://github.com/Lira-Electronica/HardwareL/blob/master/Pines%20HD74LS04P.JPG)
+
+_**Figura 4: Pines del Inversor HD74LS04P**_
+##
+Para el
+
+![Circuito de acondicionamiento de los sensores digitales](https://github.com/Lira-Electronica/HardwareL/blob/master/Circuito%20de%20acondicionamiento%20digitales.PNG)
+
+Figura 5: Circuito de acondicionamiento para los sensores digitales
+##
+
+![Simulacion del circuito de acondicionamiento circuito digitales](https://github.com/Lira-Electronica/HardwareL/blob/master/Simulacion%20Circuito%20Acondicionamiento%20Digitales.PNG)
+
+_**Figura 6: Simulación del circuito de acondicionamiento para los sensores digitales (Amarillo=Salida Fotodiodo y Fototransistor Sonidos Sostenidos, Verde= Salida Sensor Efecto Hall y Rojo= Salida Fotodiodo y Fototransistor Sonidos Naturales)**_
